@@ -1,0 +1,1 @@
+{"name":"bounded-fill","version":"0.1.0","license":"MIT","location":{"githubOwner":"poyeshsoftware","githubRepo":"purescript-bounded-fill"},"ref":"v0.1.0","dependencies":{"foldable-traversable":">=6.0.0 <7.0.0","maybe":">=6.0.0 <7.0.0","prelude":">=6.0.0 <7.0.0"}}
